@@ -26,7 +26,7 @@ All’interno troverai i seguenti file di configurazione:
 
 1. Assicurati di avere **SenseiClassResourceBar** installato e aggiornato.
 2. Avvia World of Warcraft e accedi al personaggio.
-3. Val al menu principale `ESC`  e poi Modifica Interfaccia
+3. Val al menu principale `ESC`  e poi vai in "Modalità Modifica"
 4. Seleziona le Bar dell'Addon SenseiClassResourceBar
 5. Vai alla sezione **Import / Export**.
 6. Copia il contenuto del file desiderato.
