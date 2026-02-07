@@ -22,6 +22,10 @@ All’interno troverai i seguenti file di configurazione:
   
   [Secondary Resource Bar](secondary_resource_bar.txt)
 
+## 🖼️ Interfaccia Gioco
+
+Qui trovi l'interfaccia completa [Interfaccia Completa](https://github.com/Rakeiroshi/Word-of-Warcraft-game-Interface-Tatakialkazu)
+
 ## ⚙️ Installazione
 
 1. Assicurati di avere **SenseiClassResourceBar** installato e aggiornato.
